@@ -1,9 +1,16 @@
-services:
-  - type: web
-    name: sfia-skills
-    runtime: python
-    buildCommand: pip install poetry && poetry install --no-root
-    startCommand: poetry run uvicorn app.main:app --host 0.0.0.0 --port $PORT
-    envVars:
-      - key: PYTHON_VERSION
-        value: 3.11.0
+# Exported from Render on 2026-03-10T16:10:26Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: SFIA-SKILLS
+      runtime: python
+      repo: https://github.com/Tonybleything76/SFIA-SKILLS
+      plan: free
+      region: oregon
+      buildCommand: pip install poetry && poetry install --no-root
+      startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+      autoDeployTrigger: commit
