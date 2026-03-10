@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SFIA 9 Skills Browser</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>SFIA 9</h1>
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="skills">Browse Skills</button>
+      <button class="tab-btn" data-tab="roles">Roles</button>
+    </nav>
+    <input id="search-input" type="search" placeholder="Search skills..." autocomplete="off">
+    <select id="level-filter">
+      <option value="">All levels</option>
+      <option value="1">Level 1</option>
+      <option value="2">Level 2</option>
+      <option value="3">Level 3</option>
+      <option value="4">Level 4</option>
+      <option value="5">Level 5</option>
+      <option value="6">Level 6</option>
+      <option value="7">Level 7</option>
+    </select>
+    <span id="result-count"></span>
+  </header>
+
+  <!-- Skills Tab -->
+  <div class="layout" id="tab-skills">
+    <aside>
+      <h2>Categories</h2>
+      <button class="clear-filter-btn" id="clear-category-btn" style="display:none">✕ Clear filter</button>
+      <div id="category-tree"></div>
+    </aside>
+    <main>
+      <div id="skills-panel">
+        <div class="loading" id="loading">Loading SFIA skills...</div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+      <div id="detail-panel"></div>
+    </main>
+  </div>
+
+  <!-- Roles Tab -->
+  <div class="layout" id="tab-roles" style="display:none">
+    <aside id="roles-sidebar">
+      <h2>Roles</h2>
+      <div id="roles-list"></div>
+    </aside>
+    <main>
+      <div id="roles-panel">
+        <div class="empty-state" id="roles-placeholder">
+          Select a role to see the skills needed at each experience level.
+        </div>
+        <div id="roles-content" style="display:none"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

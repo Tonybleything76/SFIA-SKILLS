@@ -1,0 +1,197 @@
+[
+  {
+    "id": "software-developer",
+    "title": "Software Developer",
+    "description": "Designs, builds and tests software applications across the full development lifecycle.",
+    "icon": "💻",
+    "core_skills": ["PROG", "SWDN", "DESN", "TEST", "REQM", "SLEN", "PORT", "SINT"],
+    "levels": {
+      "entry": [1, 2],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "description": "Transforms raw data into actionable insights using analytics, visualisation and reporting tools.",
+    "icon": "📊",
+    "core_skills": ["DAAN", "BINT", "VISL", "DTAN", "DATM", "DBAD", "BUSA"],
+    "levels": {
+      "entry": [1, 2],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "description": "Applies statistical modelling, machine learning and advanced analytics to solve complex problems.",
+    "icon": "🔬",
+    "core_skills": ["DATS", "MLNG", "DAAN", "DTAN", "DENG", "NUAN", "HPCC", "SCMO"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps / Platform Engineer",
+    "description": "Builds and maintains CI/CD pipelines, infrastructure automation and release workflows.",
+    "icon": "⚙️",
+    "core_skills": ["DEPL", "ITOP", "CFMG", "RELM", "NTAS", "STMG", "SYSP", "HSIN"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "description": "Designs and operates scalable, resilient cloud infrastructure and services.",
+    "icon": "☁️",
+    "core_skills": ["IFDN", "ITOP", "DEPL", "STMG", "CFMG", "NTAS", "AVMT", "CPMG"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "security-analyst",
+    "title": "Security Analyst",
+    "description": "Monitors, detects and responds to security threats and vulnerabilities across systems.",
+    "icon": "🛡️",
+    "core_skills": ["SCTY", "SCAD", "VUAS", "IAMT", "THIN", "INAS", "USUP", "PBMG"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "cybersecurity-engineer",
+    "title": "Cybersecurity Engineer",
+    "description": "Builds defensive and offensive security capabilities, conducts testing and drives security architecture.",
+    "icon": "🔐",
+    "core_skills": ["PENT", "VURE", "OCOP", "THIN", "IAMT", "DGFS", "CRIM", "SCTY"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "ux-designer",
+    "title": "UX / Product Designer",
+    "description": "Creates user-centred designs through research, prototyping and iterative testing.",
+    "icon": "🎨",
+    "core_skills": ["HCEV", "URCH", "UNAN", "ACIN", "USEV", "CEXP", "INCA", "GRDN"],
+    "levels": {
+      "entry": [1, 2],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "product-manager",
+    "title": "Product Manager",
+    "description": "Defines product strategy, prioritises features and aligns teams around customer and business outcomes.",
+    "icon": "🗺️",
+    "core_skills": ["PROD", "REQM", "BUSA", "DEMG", "STPL", "BPRE", "BSMO", "FEAS"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "project-manager",
+    "title": "Project / Delivery Manager",
+    "description": "Plans and delivers technology projects, managing scope, risk, budget and stakeholder expectations.",
+    "icon": "📋",
+    "core_skills": ["PRMG", "DEMG", "POMG", "PGMG", "PROF", "RLMT", "BURM", "BENM"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "enterprise-architect",
+    "title": "Enterprise / Solution Architect",
+    "description": "Shapes technology strategy, defines architecture standards and guides complex technical decisions.",
+    "icon": "🏛️",
+    "core_skills": ["ARCH", "STPL", "EMRG", "IRMG", "GOVN", "ITSP", "INOV", "SUST"],
+    "levels": {
+      "entry": [3, 4],
+      "practitioner": [4, 5],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "machine-learning-engineer",
+    "title": "ML / AI Engineer",
+    "description": "Builds and deploys machine learning models and AI-powered systems into production.",
+    "icon": "🤖",
+    "core_skills": ["MLNG", "DATS", "DENG", "PROG", "HPCC", "AIDE", "SWDN", "DEPL"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "it-manager",
+    "title": "IT Manager / Service Manager",
+    "description": "Manages IT operations, services and teams to ensure reliable and effective technology delivery.",
+    "icon": "🖥️",
+    "core_skills": ["ITMG", "ITOP", "SCMG", "SLMO", "CHMG", "PBMG", "USUP", "ASMG"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "learning-development",
+    "title": "Learning & Development Professional",
+    "description": "Designs, delivers and manages learning programmes to build digital and technical capability.",
+    "icon": "📚",
+    "core_skills": ["TMCR", "ETDL", "ETMG", "LEDA", "SUBF", "TEAC", "PDSV", "OCEN"],
+    "levels": {
+      "entry": [2, 3],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  },
+  {
+    "id": "business-analyst",
+    "title": "Business Analyst",
+    "description": "Bridges business needs and technology solutions through analysis, modelling and requirements definition.",
+    "icon": "📐",
+    "core_skills": ["BUSA", "REQM", "BSMO", "BPRE", "FEAS", "BPTS", "DTAN", "BINT"],
+    "levels": {
+      "entry": [1, 2],
+      "practitioner": [3, 4],
+      "senior": [5, 6],
+      "principal": [6, 7]
+    }
+  }
+]
